@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+
+# Production builds
+/build
+/dist
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by Jest
+coverage/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# npm debug files
+npm-debug.log*
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Local env files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# React
+# misc
+/.git
+/README.md
+/build/
+
+# parcel-bundler
+.cache/
+
+# vuepress
+.vuepress/dist
+
+# fuse-box
+.fusebox/
+
+# content of .gitignore for react projects
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+# misc
+/.git
+*~
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+/public
+/src
+/package.json
+/package-lock.json
+/yarn.lock
